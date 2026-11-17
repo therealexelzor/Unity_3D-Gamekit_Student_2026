@@ -21,11 +21,11 @@ MonoBehaviour:
     Path: event:/Box break
   boxDestroyAudio:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -2013367320
+      Data2: 1315853488
+      Data3: -1019690318
+      Data4: -766213667
+    Path: event:/jababdo
   switchAudio:
     Guid:
       Data1: 0

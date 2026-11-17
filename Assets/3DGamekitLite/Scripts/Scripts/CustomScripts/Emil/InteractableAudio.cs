@@ -16,6 +16,12 @@ public class InteractableAudio : ScriptableObject
 
     }
 
+    public void BoxDestroyPlay(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(boxDestroyAudio,objectTransform.position);
+        
+    }
+
 
 
 }
