@@ -4,8 +4,8 @@ using FMOD.Studio;
 using FMODUnity;
 public class EllenAudio : MonoBehaviour
 {
-    [SerializeField] private CharacterAudio ellenAdioData;
-    
+    [SerializeField] public CharacterAudio ellenAudioData;
+    private EventInstance meleeInstance;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -19,10 +19,16 @@ public class EllenAudio : MonoBehaviour
         
     }
 
-    public void MeleeAudioPlay(int comboValue)
+    public void MeleeAudioPlay(int comboValue, GameObject meleeObj)
     {
         Debug.Log("combo is:" + comboValue);
-        
-        
+        meleeInstance = RuntimeManager.CreateInstance(ellenAudioData.meleeAttack);
+        RuntimeManager.AttachInstanceToGameObject(meleeInstance, meleeObj.gameObject);
+        meleeInstance.setParameterByName("ComboValue", comboValue);
+
+        meleeInstance.start();
+        meleeInstance.clearHandle();
+
     }
+    
 }

@@ -6674,8 +6674,8 @@ MonoBehaviour:
   - {fileID: 114324844485793392}
   - {fileID: 114764446501421412}
   - {fileID: 114947613401632800}
-  hitAudio: {fileID: 0}
-  attackAudio: {fileID: 0}
+  hitAudio: {fileID: 1670264604375016}
+  attackAudio: {fileID: 1137306918061848}
 --- !u!114 &114642486581907182
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15632,6 +15632,7 @@ MonoBehaviour:
   meleeWeapon: {fileID: 114298887321203036}
   footstepSource: {fileID: 1063099897946804}
   voiceSource: {fileID: 1967731790908038}
+  ellenAudio: {fileID: 0}
 --- !u!114 &114166992771378430
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15706,7 +15707,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 933174d337691824eb7b23b9ce7b50c9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EllenAudio
-  ellenAdioData: {fileID: 11400000, guid: 28b053682fc4c4d4ba02a159d94c735c, type: 2}
+  ellenAudioData: {fileID: 11400000, guid: 28b053682fc4c4d4ba02a159d94c735c, type: 2}
 --- !u!1 &1991646998098166
 GameObject:
   m_ObjectHideFlags: 0
