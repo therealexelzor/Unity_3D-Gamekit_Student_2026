@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterAudio
   footstepEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -1331860872
+      Data2: 1221711161
+      Data3: -2005717067
+      Data4: 1164830753
+    Path: event:/Player/Ply_Footsteps
   landEvent:
     Guid:
       Data1: 0
