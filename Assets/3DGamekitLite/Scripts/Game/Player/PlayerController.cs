@@ -664,6 +664,7 @@ namespace Gamekit3D
             CameraShake.Shake(CameraShake.k_PlayerHitShakeAmount, CameraShake.k_PlayerHitShakeTime);
 
             // Play an audio clip of being hurt.
+            ellenAudio.TakeDamagePlay
             
         }
 
