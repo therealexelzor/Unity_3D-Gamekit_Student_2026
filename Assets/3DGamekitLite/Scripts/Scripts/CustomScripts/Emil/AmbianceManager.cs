@@ -4,7 +4,7 @@ using FMODUnity;
 
 public enum AmbianceType
 {
-        None, Jungle, Cave
+        None, Jungle, Cave, Weather
 }
 
 
@@ -12,7 +12,11 @@ public class AmbianceManager : MonoBehaviour
 {
     public static AmbianceManager Instance { get; private set; }
 
-    public AmbianceType currentAmbiance = AmbianceType.None;
+    [SerializeField]private AmbianceType currentAmbiance = AmbianceType.None;
+    [SerializeField] private StudioEventEmitter weatherEmitter, jungleEmitter, caveEmitter;
+    [SerializeField] private StudioEventEmitter currentEmitter;
+    
+    private GameObject playerObject;
     
     private void Awake()
     {
@@ -32,18 +36,38 @@ public class AmbianceManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        playerObject = GameObject.FindWithTag("Player");
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        transform.position =playerObject.transform.position;
     }
 
+
+    public void GetEmitter(AmbianceType ambType)
+    {
+        switch (ambType)
+        {
+            case AmbianceType.None:
+                break;
+            case AmbianceType.Jungle:
+                currentEmitter = jungleEmitter;
+                break;
+            case AmbianceType.Cave:
+                currentEmitter = caveEmitter;
+                break;
+            case AmbianceType.Weather:
+                currentEmitter = weatherEmitter;
+                break;
+         
+        }
+    }
+    
     public void PlayAmbiance(AmbianceType ambType)
     {
-        currentAmbiance = ambType;
-        Debug.Log("Current Ambiance is:"+currentAmbiance);
+        GetEmitter(ambType);
+        currentEmitter.Play();
     }
 }
