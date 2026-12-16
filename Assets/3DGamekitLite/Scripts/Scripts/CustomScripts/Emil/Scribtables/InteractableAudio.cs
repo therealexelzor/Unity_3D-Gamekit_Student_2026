@@ -22,6 +22,25 @@ public class InteractableAudio : ScriptableObject
         
     }
 
+    public EventInstance DoorAudio(EventInstance eventInstance, GameObject obj)
+    {
+      eventInstance = RuntimeManager.CreateInstance(doorAudio);
+      RuntimeManager.AttachInstanceToGameObject(eventInstance, obj, obj.GetComponent<Rigidbody>());
+      eventInstance.start();
+      return eventInstance;
+
+    }
+
+    public void DoorClosed(EventInstance eventInstance)
+    {
+        eventInstance.keyOff();
+        eventInstance.release();
+    }
+    public void SwitchOn(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(switchAudio, objectTransform.position);
+    }
 
 
+    
 }

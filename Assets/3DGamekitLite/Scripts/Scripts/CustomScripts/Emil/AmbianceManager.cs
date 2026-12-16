@@ -28,7 +28,6 @@ public class AmbianceManager : MonoBehaviour
         else
         {
             Instance = this;
-            
         }
         DontDestroyOnLoad(this);
     }
@@ -36,13 +35,13 @@ public class AmbianceManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        playerObject = GameObject.FindWithTag("Player");
+        //playerObject = GameObject.FindWithTag("Player");
     }
 
     // Update is called once per frame
     void Update()
     {
-        transform.position =playerObject.transform.position;
+        transform.position = GameObject.FindWithTag("Player").transform.position;
     }
 
 

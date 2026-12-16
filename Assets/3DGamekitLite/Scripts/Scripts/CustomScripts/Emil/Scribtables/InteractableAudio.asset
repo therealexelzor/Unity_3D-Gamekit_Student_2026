@@ -18,25 +18,25 @@ MonoBehaviour:
       Data2: 1288419176
       Data3: 688433808
       Data4: 1444222315
-    Path: event:/Box break
+    Path: event:/Interactable/Int_Heal
   boxDestroyAudio:
     Guid:
       Data1: -2013367320
       Data2: 1315853488
       Data3: -1019690318
       Data4: -766213667
-    Path: event:/jababdo
+    Path: event:/Interactable/Int_Box_Break
   switchAudio:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -992364199
+      Data2: 1114197095
+      Data3: 388564616
+      Data4: 741337633
+    Path: event:/Interactable/Int_Switch
   doorAudio:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1486841439
+      Data2: 1105201565
+      Data3: -2108562498
+      Data4: -1870593590
+    Path: event:/Interactable/Int_door_open
