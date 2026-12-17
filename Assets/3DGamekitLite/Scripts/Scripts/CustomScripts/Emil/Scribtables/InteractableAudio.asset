@@ -40,3 +40,17 @@ MonoBehaviour:
       Data3: -2108562498
       Data4: -1870593590
     Path: event:/Interactable/Int_door_open
+  keypickupAudio:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  acidSplash:
+    Guid:
+      Data1: 1329980323
+      Data2: 1102389543
+      Data3: -160315214
+      Data4: 1595822652
+    Path: event:/Player/Acid_Splash

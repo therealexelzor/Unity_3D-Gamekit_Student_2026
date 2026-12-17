@@ -7,7 +7,7 @@ using FMODUnity;
 public class InteractableAudio : ScriptableObject
 {
     //Declares a EvenReference that holds a reference to our specific event
-    [SerializeField] private EventReference pickupHealth, boxDestroyAudio, switchAudio, doorAudio;
+    [SerializeField] private EventReference pickupHealth, boxDestroyAudio, switchAudio, doorAudio, keypickupAudio, acidSplash;
 
     //Decalres a method that should play the pickuphealth sound wihtout any 3D-positioning
     public void PickupHealthPlay()
@@ -39,6 +39,14 @@ public class InteractableAudio : ScriptableObject
     public void SwitchOn(Transform objectTransform)
     {
         RuntimeManager.PlayOneShot(switchAudio, objectTransform.position);
+    }
+    public void KeyPickup(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(keypickupAudio, objectTransform.position);
+    }
+    public void AcidSplash(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(acidSplash, objectTransform.position);
     }
 
 
